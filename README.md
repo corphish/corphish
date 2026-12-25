@@ -1,20 +1,34 @@
-### Hi there 👋 Thanks for landing here!
-- 🔭 I’m currently working on [Custom ROM Manager](https://play.google.com/store/apps/details?id=com.corphish.customrommanager.free), [Night Light (KCAL)](https://play.google.com/store/apps/details?id=com.corphish.nightlight.generic) and [PrefEdit](https://play.google.com/store/apps/details?id=com.corphish.prefedit).
-- 🌱 I’m currently learning Kotlin and Android.
-- 💬 Ask me about anything related to Android.
+# Hi, I'm Avinaba 👋
 
-![Statistics](https://github-readme-stats.vercel.app/api?username=corphish&hide=stars,contribs&count_private=true&show_icons=true)
+Android engineer with 7 years of experience building apps and SDKs in Kotlin. I work with Jetpack Compose and Kotlin Multiplatform, and my background spans Android Automotive (AAOS) and security SDKs.
 
-<!--
-**corphish/corphish** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## What I'm building
 
-Here are some ideas to get you started:
+[![TextTools](https://github-readme-stats.vercel.app/api/pin/?username=corphish&repo=TextTools&theme=tokyonight)](https://github.com/corphish/TextTools)
+[![compose-dimension-system](https://github-readme-stats.vercel.app/api/pin/?username=corphish&repo=compose-dimension-system&theme=tokyonight)](https://github.com/corphish/compose-dimension-system)
 
+#### TextTools
+![stars](https://img.shields.io/github/stars/corphish/TextTools?style=flat)
 
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
+Text utilities right in the text selection menu, like math, transforms and find and replace, for Android.
 
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+#### compose-dimension-system
+A KMP Gradle plugin that generates type-safe Compose dimensions from TOML specs.
+
+## Tech I use
+
+[![Tech](https://skillicons.dev/icons?i=kotlin,androidstudio,java,gradle,githubactions,python)](https://skillicons.dev)
+
+Jetpack Compose · Compose Multiplatform · KMP · Fastlane
+
+## GitHub stats
+
+![GitHub stats](https://github-readme-stats.vercel.app/api?username=corphish&show_icons=true&theme=tokyonight)
+![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=corphish&layout=compact&theme=tokyonight)
+
+![Contribution streak](https://streak-stats.demolab.com?user=corphish&theme=tokyonight)
+
+## Find me
+
+- Website: [corphish.github.io](https://corphish.github.io)
+- Contact: [LinkedIn](https://www.linkedin.com/in/avinabadalal/)
